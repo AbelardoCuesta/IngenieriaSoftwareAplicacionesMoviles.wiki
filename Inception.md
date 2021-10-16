@@ -9,3 +9,6 @@
 |HU06 |Consultar la información detallada de un coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales |Crear el enlace desde la lista de coleccionistas para cada coleccionista, Implementación del servicio API Rest, Implementar la vista que visualice la información del coleccionista seleccionado.|X|3|
 |HU07 |Crear un álbum|Como coleccionista quiero agregar un álbum al listado. |Implementación del servicio API Rest, Creación de la vista del formulario para crear el álbum|X|3 |
 |HU08 |Asociar tracks con un álbum|Como coleccionista quiero agregar agregar tracks a un álbum para actualizar el catalogo. |Implementación del servicio API Rest, Implementar en el detalle del álbum seleccionado la opción de asociar tracks, Creación de la vista del formulario para asociar tracks|X|3 |
+
+
+### URL Marvel App Prototipo: https://marvelapp.com/prototype/7860ba3
