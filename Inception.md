@@ -15,9 +15,9 @@ Para la estimación de puntos de historias de usuario se utilizó la técnica de
 Se utilizó la equivalencia de escala Fibonacci entre puntos de historia de usuario y cantidad de horas de dedicación. 
 La siguiente es la equivalencia utilizada:
 
-1 Punto - 2 horas
-2 Puntos - 4 horas
-3 puntos - 8 horas
+1 Punto - 2 horas|
+2 Puntos - 4 horas|
+3 puntos - 8 horas|
 5 puntos - 16 horas
  
 ### Evidencia Reunión planing poker: https://youtu.be/OsUEbfx11Pw
