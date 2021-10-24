@@ -10,5 +10,15 @@
 |HU07 |Crear un álbum|Como coleccionista quiero agregar un álbum al listado. | - [Implementación del servicio API Rest](https://github.com/AbelardoCuesta/IngenieriaSoftwareAplicacionesMoviles/issues/18), <br/> - [Creación de la vista del formulario para crear el álbum](https://github.com/AbelardoCuesta/IngenieriaSoftwareAplicacionesMoviles/issues/20)|5|3 |
 |HU08 |Asociar tracks con un álbum|Como coleccionista quiero agregar agregar tracks a un álbum para actualizar el catalogo. | - [Implementación del servicio API Rest](https://github.com/AbelardoCuesta/IngenieriaSoftwareAplicacionesMoviles/issues/10), <br/> - [Implementar en el detalle del álbum seleccionado la opción de asociar tracks](https://github.com/AbelardoCuesta/IngenieriaSoftwareAplicacionesMoviles/issues/14), <br/> - [Creación de la vista del formulario para asociar tracks](https://github.com/AbelardoCuesta/IngenieriaSoftwareAplicacionesMoviles/issues/16)|5|3 |
 
+### Estimación puntos de historia de usuario:
+Para la estimación de puntos de historias de usuario se utilizó la técnica de planing poker.
+Se utilizó la equivalencia de escala Fibonacci entre puntos de historia de usuario y cantidad de horas de dedicación. 
+La siguiente es la equivalencia utilizada:
 
+1 Punto - 2 horas
+2 Puntos - 4 horas
+3 puntos - 8 horas
+5 puntos - 16 horas
+ 
+### Evidencia Reunión planing poker: https://youtu.be/OsUEbfx11Pw
 ### URL Marvel App Prototipo: https://marvelapp.com/prototype/7860ba3
