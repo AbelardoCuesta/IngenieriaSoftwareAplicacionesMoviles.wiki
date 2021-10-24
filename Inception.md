@@ -11,7 +11,7 @@ La siguiente es la equivalencia utilizada:
 ## Evidencia Reunión planing poker: https://youtu.be/OsUEbfx11Pw
 ## URL Marvel App Prototipo: https://marvelapp.com/prototype/7860ba3
 
-# Product back log
+## Product back log
 | ID | Nombre HU                  | Resumen| Tareas | Puntos HU| Sprint|
 |---------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|
 |HU01 |Consultar catálogo de álbumes |Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |  - [Implementación del servicio API Rest](https://github.com/AbelardoCuesta/IngenieriaSoftwareAplicacionesMoviles/issues/1) <br/>  - [Implementar la vista que visualice el resultado del servicio Rest de acuerdo al diseño UX/UI](https://github.com/AbelardoCuesta/IngenieriaSoftwareAplicacionesMoviles/issues/2) <br/> - [Crear el enlace desde el menú principal que lleve a esta vista](https://github.com/AbelardoCuesta/IngenieriaSoftwareAplicacionesMoviles/issues/3) | 5 |1 |
