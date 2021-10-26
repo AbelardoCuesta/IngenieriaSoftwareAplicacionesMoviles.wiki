@@ -11,6 +11,12 @@ La siguiente es la equivalencia utilizada:
 ## Evidencia Reunión planing poker: https://youtu.be/OsUEbfx11Pw
 ## URL Marvel App Prototipo: https://marvelapp.com/prototype/7860ba3
 
+## Evidencia reunión - segunda semana: https://uniandes-my.sharepoint.com/personal/j_cuestaa_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fj%5Fcuestaa%5Funiandes%5Fedu%5Fco%2FDocuments%2FIngenieriaMovil%28Semestre2%2DCiclo2%29%2FActaReunion%2Epdf&parent=%2Fpersonal%2Fj%5Fcuestaa%5Funiandes%5Fedu%5Fco%2FDocuments%2FIngenieriaMovil%28Semestre2%2DCiclo2%29&originalPath=aHR0cHM6Ly91bmlhbmRlcy1teS5zaGFyZXBvaW50LmNvbS86YjovZy9wZXJzb25hbC9qX2N1ZXN0YWFfdW5pYW5kZXNfZWR1X2NvL0VTc2I1ODZnNloxRGdhZmkxN3QybTVVQnQ0R0w3bl9Ld3lLOVNNd2F3MnlMSnc%5FcnRpbWU9cjRYNHRMbVkyVWc
+
+## Evidencia reunión - primera semana:  https://uniandes-my.sharepoint.com/personal/k_correa_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fk%5Fcorrea%5Funiandes%5Fedu%5Fco%2FDocuments%2FUNIANDES%2FMODULO%204%2FINGENIERIA%20DEL%20SOFTWARE%20PARA%20APLICACIONES%20MOVILES%2FActaReunion%2Epdf&parent=%2Fpersonal%2Fk%5Fcorrea%5Funiandes%5Fedu%5Fco%2FDocuments%2FUNIANDES%2FMODULO%204%2FINGENIERIA%20DEL%20SOFTWARE%20PARA%20APLICACIONES%20MOVILES&originalPath=aHR0cHM6Ly91bmlhbmRlcy1teS5zaGFyZXBvaW50LmNvbS86YjovZy9wZXJzb25hbC9rX2NvcnJlYV91bmlhbmRlc19lZHVfY28vRVdjaDdPYmFIYzlHaHcxSVlvZ3ZaUlVCSTdBT2J2TTJjWHZERW9LYl9hMElLZz9ydGltZT0wWWE4WHJtWTJVZw
+
+
+
 ## Product back log
 | ID | Nombre HU                  | Resumen| Tareas | Puntos HU| Sprint|
 |---------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|
