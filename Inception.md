@@ -1,5 +1,5 @@
 ## Retrospectiva Inception:
-Enlace a miro:https://miro.com/app/board/o9J_lmr5ZdA=/?invite_link_id=694135159914
+Enlace a miro: https://miro.com/app/board/o9J_lmr5ZdA=/?invite_link_id=694135159914
 
 ## Estimación puntos de historia de usuario:
 Para la estimación de puntos de historias de usuario se utilizó la técnica de planing poker.
