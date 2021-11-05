@@ -1,3 +1,5 @@
+## Documento de estrategia de pruebas:
+La documentación de la estrategia se encuentra en el siguiente enlace: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 ## Arquitectura de Vinilos Mobile: 
 ### Vista Funcional - Modelo Componentes-Conector
@@ -9,8 +11,6 @@
 ### Vista de Información- Modelo de clases
 ![DiagramaClases](https://user-images.githubusercontent.com/78747930/140448695-b7e86d1e-e739-4abd-91c4-f7713455fbaf.JPG)
 
-## Documento de estrategia de pruebas:
-La documentación de la estrategia se encuentra en el siguiente enlace: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 ## Retrospectiva Inception:
 Enlace a miro: https://miro.com/app/board/o9J_lmr5ZdA=/?invite_link_id=694135159914
