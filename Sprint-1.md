@@ -9,7 +9,8 @@ Enlace: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ![ComponenteConector](https://user-images.githubusercontent.com/78747930/140448700-7b30d4d0-ce55-4f8a-a45e-e90ff62f4941.JPG)
 
 ### Vista Funcional - Modelo de paquetes
-![DiagramaPaquetesVinilos](https://user-images.githubusercontent.com/78747930/140448697-7bb9e2b9-f5ac-4d97-b602-06c9299d47b6.jpg)
+![DiagramaPaquetesVinilos](https://user-images.githubusercontent.com/78747930/140612819-6104b6ff-8015-496c-8010-4c9a84778dc6.jpg)
+
 
 ### Vista de Información- Modelo de clases
 ![DiagramaClases](https://user-images.githubusercontent.com/78747930/140448695-b7e86d1e-e739-4abd-91c4-f7713455fbaf.JPG)
