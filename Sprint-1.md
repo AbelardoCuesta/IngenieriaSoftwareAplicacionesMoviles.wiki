@@ -1,5 +1,8 @@
 ## Documento de estrategia de pruebas:
-La documentación de la estrategia se encuentra en el siguiente enlace: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+La documentación de la estrategia se encuentra en el siguiente enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/j_cuestaa_uniandes_edu_co/EZcmweE8_TJMnQ64E-fG8_gBd7SARnNT07WbOSnlIxchig?e=Ws2rGY
+
+## Resultados pruebas:
+Enlace: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 ## Arquitectura de Vinilos Mobile: 
 ### Vista Funcional - Modelo Componentes-Conector
