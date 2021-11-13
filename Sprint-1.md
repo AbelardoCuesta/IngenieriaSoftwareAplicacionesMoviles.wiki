@@ -1,3 +1,6 @@
+## Retrospectiva Sprint 1:
+Enlace: https://miro.com/app/board/o9J_lj8ns6c=/?invite_link_id=233122664858
+
 ## Documento de estrategia de pruebas:
 La documentación de la estrategia se encuentra en el siguiente enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/j_cuestaa_uniandes_edu_co/EZcmweE8_TJMnQ64E-fG8_gBd7SARnNT07WbOSnlIxchig?e=Ws2rGY
 
