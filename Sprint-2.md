@@ -13,3 +13,5 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/j_cuestaa_uniandes_edu
 
 ### Vista de Información- Modelo de clases
 ![DiagramaClases](https://user-images.githubusercontent.com/78747930/140448695-b7e86d1e-e739-4abd-91c4-f7713455fbaf.JPG)
+
+### Prácticas para evitar ANRs
