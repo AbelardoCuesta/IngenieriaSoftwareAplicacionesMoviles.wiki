@@ -15,7 +15,7 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/j_cuestaa_uniandes_edu
 ![DiagramaClases](https://user-images.githubusercontent.com/78747930/140448695-b7e86d1e-e739-4abd-91c4-f7713455fbaf.JPG)
 
 ### Prácticas para evitar ANRs
-Se utilizó corrutinas para evitar ANRs en las 5 historias de usuarios desarrolladas, con el fín de realizar las consultas de la información a los servicios web de forma eficiente, a la vez que se preserva la estabilidad de la aplicación. Estas corrutinas se lanzan desde los viewmodels. A continuación se muestra una imagen de su implementación en algunas de estas historias de usuario:
+Se utilizó corrutinas para evitar ANRs en las 5 historias de usuarios desarrolladas, con el fín de realizar las consultas de la información a los servicios web de forma eficiente, a la vez que se preserva la estabilidad de la aplicación. Estas corrutinas se lanzan desde los viewmodels. A continuación se muestra un ejemplo de su implementación en algunas de estas historias de usuario:
 
 ![Corrutinas2](https://user-images.githubusercontent.com/78747930/142553902-93d03d74-c379-4115-842c-1068abc63f82.JPG)
 ![Corrutinas](https://user-images.githubusercontent.com/78747930/142553906-ad8358de-87ae-4e16-82b6-8a2ceeeb18ab.JPG)
