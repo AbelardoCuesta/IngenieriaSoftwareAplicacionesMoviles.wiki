@@ -21,4 +21,7 @@ Se utilizó corrutinas para evitar ANRs en las 5 historias de usuarios desarroll
 ![Corrutinas](https://user-images.githubusercontent.com/78747930/142553906-ad8358de-87ae-4e16-82b6-8a2ceeeb18ab.JPG)
 
  ### Prácticas para reducir consumo de Memoria Ram
+Se implementó estrategias de caché y obtención de la información desde el repositorio de una aplicación con la arquitectura de Jetpack y MVVM. Utilizando la estrategia Cache falling back to network, el almacenamiento local se hará por medio de Shared Preferences, y dada la baja tasa de actualización no se manejará un tiempo de vigencia para los datos almacenados. A continuación, se muestra un ejemplo de la implementación en el repositorio de la historia de usuario Ver el detalle de un album:
+![MemoriaReduccion](https://user-images.githubusercontent.com/78747930/142555602-bf0b4c96-1fd5-4534-bfbe-585226404896.JPG)
+
 
