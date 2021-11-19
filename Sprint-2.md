@@ -24,4 +24,8 @@ Se utilizó corrutinas para evitar ANRs en las 5 historias de usuarios desarroll
 Se implementó estrategias de caché y obtención de la información desde el repositorio de una aplicación con la arquitectura de Jetpack y MVVM. Utilizando la estrategia Cache falling back to network, el almacenamiento local se hará por medio de Shared Preferences, y dada la baja tasa de actualización no se manejará un tiempo de vigencia para los datos almacenados. A continuación, se muestra un ejemplo de la implementación en el repositorio de la historia de usuario Ver el detalle de un album:
 ![MemoriaReduccion](https://user-images.githubusercontent.com/78747930/142555602-bf0b4c96-1fd5-4534-bfbe-585226404896.JPG)
 
+## Documento de estrategia de pruebas:
+La documentación de la estrategia se encuentra en el siguiente enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/j_cuestaa_uniandes_edu_co/ERXJnySfBcRGsNOWGV6EnogBLYcRPgsHNFuAQK_wRbhQcA?e=oURp6A
 
+## Resultados pruebas:
+Enlace: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
