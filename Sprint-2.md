@@ -34,3 +34,8 @@ La documentación de la estrategia se encuentra en el siguiente enlace: https://
 
 ## Resultados pruebas:
 Enlace: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+## Prueba de perfilamiento:
+En el siguiente enlace se detalla las pruebas de perfilamiento realizadas en la aplicación Vinilos, esto con el objetivo de monitorear y optimizar los recursos computacionales que consume la App.
+Enlace: https://youtu.be/nJvkaZZmKTs
+
