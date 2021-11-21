@@ -9,6 +9,9 @@ De acuerdo al desempeño y velocidad del equipo, se concluye que la estimación 
 ## Evidencia reunión - quinta semana:
 Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/j_cuestaa_uniandes_edu_co/EWQEr6-VakJGk3sGjP_lv9wBEqEgRvFwZRq_jJ5i0OMEhA?e=IsrRzN
 
+## Evidencia reunión - sexta semana:
+Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/j_cuestaa_uniandes_edu_co/EZE1BVcTzX9MkIjXY3qUI_MBKes6qnFIR7vdddUMRTbU9g?e=ddk3re
+
 ## Arquitectura de Vinilos Mobile - Sprint 2: 
 ### Vista Funcional - Modelo Componentes-Conector
 ![ComponenteConector](https://user-images.githubusercontent.com/78747930/140448700-7b30d4d0-ce55-4f8a-a45e-e90ff62f4941.JPG)
@@ -41,7 +44,8 @@ En conclusión estas micro-optimizaciones correspondieron a eliminación de cód
 La documentación de la estrategia se encuentra en el siguiente enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/j_cuestaa_uniandes_edu_co/ERXJnySfBcRGsNOWGV6EnogBLYcRPgsHNFuAQK_wRbhQcA?e=oURp6A
 
 ## Resultados pruebas:
-Enlace: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+En el siguiente enlace se documenta los resultados de las pruebas de perfilamiento, automatizadas con Espresso, aleatorias y análisis estático con Lint
+Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/k_correa_uniandes_edu_co/EbgI2qE0DPlKiqgsXWm1MIoB7XV8L3v2ngX_ecbQgKQXsw?e=fJnAs4
 
 ## Prueba de perfilamiento:
 En el siguiente enlace se detalla las pruebas de perfilamiento realizadas en la aplicación Vinilos, esto con el objetivo de monitorear y optimizar los recursos computacionales que consume la App.
