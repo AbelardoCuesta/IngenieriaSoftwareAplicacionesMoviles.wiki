@@ -29,6 +29,14 @@ Se utilizó corrutinas para evitar ANRs en las 5 historias de usuarios desarroll
 Se implementó estrategias de caché y obtención de la información desde el repositorio de una aplicación con la arquitectura de Jetpack y MVVM. Utilizando la estrategia Cache falling back to network, el almacenamiento local se hará por medio de Shared Preferences, y dada la baja tasa de actualización no se manejará un tiempo de vigencia para los datos almacenados. A continuación, se muestra un ejemplo de la implementación en el repositorio de la historia de usuario Ver el detalle de un album:
 ![MemoriaReduccion](https://user-images.githubusercontent.com/78747930/142555602-bf0b4c96-1fd5-4534-bfbe-585226404896.JPG)
 
+### Micro-Optimizaciones
+Se alicó micro-optimizaciones para mejorar el desempeño de la app. Utilizando la herramienta de análisis estático Lint para detectar oportunidades de mejora a nivel del código. En el siguiente enlace se comparte el commit que hace referencia a dichas mejoras: https://github.com/AbelardoCuesta/IngenieriaSoftwareAplicacionesMoviles/commit/302ea8babfbecca58b1ecd3a0bf5fed2a509b822
+
+En conclusión estas micro-optimizaciones correspondieron a eliminación de código muerto y de objetos sin uso alguno. En las siguientes imágenes se señala con rojo algunas de las eliminaciones para lograr las mejoras:
+![Microoptimizacion1](https://user-images.githubusercontent.com/78747930/142766522-f74ea236-7093-4b32-8fa0-089e02df380f.JPG)
+![Microoptimizacion2](https://user-images.githubusercontent.com/78747930/142766559-271ca252-4f68-44e9-92ef-cf9dfd83d7e5.JPG)
+![Microoptimizacion3](https://user-images.githubusercontent.com/78747930/142766604-bb1a1d1d-29dd-4f26-80ee-955867b80b7c.JPG)
+
 ## Documento de estrategia de pruebas:
 La documentación de la estrategia se encuentra en el siguiente enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/j_cuestaa_uniandes_edu_co/ERXJnySfBcRGsNOWGV6EnogBLYcRPgsHNFuAQK_wRbhQcA?e=oURp6A
 
