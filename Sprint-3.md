@@ -3,7 +3,7 @@
     * - [X]  [Reunión de equipo de la semana 7 y 8](Evidencia-reuniones)
     * - [ ]  [La retrospectiva del inception]()
     * - [X]  [Diseño arquitectónico del sistema](Diseño-arquitectónico-Sprint-III)
-    * - [ ]  Estrategia de pruebas
+    * - [X]  [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/js_segura_uniandes_edu_co/EZk0qnhUNERCim0jXALbFD8ByXYH-POYJf7Vm4VX5jwrRA?e=xgZbm4)
     * - [ ]  La gráfica de velocidad de la iteración
     * - [ ]  Micro-optimizaciones realizadas
     * - [ ]  Buenas prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad
