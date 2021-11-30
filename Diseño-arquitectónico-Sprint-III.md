@@ -1,4 +1,3 @@
-## Arquitectura de Vinilos Mobile - Sprint 2: 
 ### Vista Funcional - Modelo Componentes-Conector
 ![ComponenteConector](https://user-images.githubusercontent.com/78747930/140448700-7b30d4d0-ce55-4f8a-a45e-e90ff62f4941.JPG)
 
