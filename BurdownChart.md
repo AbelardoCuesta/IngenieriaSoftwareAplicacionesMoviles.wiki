@@ -1,3 +1,4 @@
 ### BurdownChart de la Iteración
 
-![BurdownCharMISO](https://user-images.githubusercontent.com/78027564/144532402-4397134a-f998-4dd0-a669-32c8bdd4e52b.png)
+![BurdownChartMISOIII](https://user-images.githubusercontent.com/78027564/144533046-2b32cc8a-4654-4d34-8d85-f54c64495829.png)
+
