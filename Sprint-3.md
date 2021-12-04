@@ -1,7 +1,7 @@
 
 * [Sprint 3](Sprint-3)
     * - [X]  [Reunión de equipo de la semana 7 y 8](Evidencia-reuniones)
-    * - [ ]  [La retrospectiva del inception]()
+    * - [X]  [La retrospectiva del inception](https://miro.com/app/board/uXjVOdBGBj8=/?invite_link_id=229346003419)
     * - [X]  [Diseño arquitectónico del sistema](Diseño-arquitectónico-Sprint-III)
     * - [X]  [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/js_segura_uniandes_edu_co/EZk0qnhUNERCim0jXALbFD8ByXYH-POYJf7Vm4VX5jwrRA?e=xgZbm4)
     * - [X]  [La gráfica de velocidad de la iteración](BurdownChart)
