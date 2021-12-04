@@ -1,4 +1,4 @@
-## Retrospectiva Sprint 1:
+## Retrospectiva Sprint 2:
 Enlace: https://miro.com/app/board/o9J_lj8ns6c=/?invite_link_id=233122664858
 
 ## Reflexión de la estimación de la iteración del Sprint 1 - Velocidad de la iteración 1:
