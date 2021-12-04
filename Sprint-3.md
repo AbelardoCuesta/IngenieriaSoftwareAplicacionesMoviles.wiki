@@ -12,4 +12,5 @@
 		__Prácticas para reducir consumo de Memoria Ram__
 				Se implementó estrategias de caché y obtención de la información desde el repositorio de una aplicación con la arquitectura de Jetpack y MVVM. Utilizando la estrategia Cache falling back to network, el almacenamiento local se hará por medio de Shared Preferences, y dada la baja tasa de actualización no se manejará un tiempo de vigencia para los datos almacenados. 
     * - [X]  [Reporte del perfilamiento de la app](microoptimizaciones)
-    * - [ ]  Análisis de accesibilidad de la app
+    * - [X]  [Análisis de accesibilidad de la app](https://www.youtube.com/watch?v=rVDUgbYzrOk)
+    * - [X]  [Resultado de la estrategia de pruebas.](https://uniandes-my.sharepoint.com/:w:/g/personal/k_correa_uniandes_edu_co/ESby1MphOsdJuzaTxuzljbkBZArWdKg4tFAPWLHKwltJQw?e=lpgkLP)
