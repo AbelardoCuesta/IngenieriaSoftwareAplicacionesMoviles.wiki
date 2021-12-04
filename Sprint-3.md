@@ -6,6 +6,10 @@
     * - [X]  [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/js_segura_uniandes_edu_co/EZk0qnhUNERCim0jXALbFD8ByXYH-POYJf7Vm4VX5jwrRA?e=xgZbm4)
     * - [X]  [La gráfica de velocidad de la iteración](BurdownChart)
     * - [X]  [Micro-optimizaciones realizadas](https://github.com/AbelardoCuesta/IngenieriaSoftwareAplicacionesMoviles/files/7653128/MicroOptimizaciones2.pdf))
-    * - [ ]  Buenas prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad
+    * - [X]  __Buenas prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad__
+				Se utilizó corrutinas para evitar ANRs en historias de usuarios desarrolladas, con el fín de realizar las consultas de la información a los servicios web de forma eficiente, a la vez que se preserva la estabilidad de la aplicación. Estas corrutinas se lanzan desde los viewmodels.
+				
+		__Prácticas para reducir consumo de Memoria Ram__
+				Se implementó estrategias de caché y obtención de la información desde el repositorio de una aplicación con la arquitectura de Jetpack y MVVM. Utilizando la estrategia Cache falling back to network, el almacenamiento local se hará por medio de Shared Preferences, y dada la baja tasa de actualización no se manejará un tiempo de vigencia para los datos almacenados. 
     * - [X]  [Reporte del perfilamiento de la app](microoptimizaciones)
     * - [ ]  Análisis de accesibilidad de la app
